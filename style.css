@@ -1,0 +1,111 @@
+* {
+    font-family: Roboto;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+body {
+    background-color: black;
+}
+
+#image {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  opacity: 0.2;
+  z-index: -1;
+}
+
+#left-panel, #right-panel {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 4rem;
+    
+}
+
+#left-panel {
+    align-items: flex-start;
+    padding-left: 8rem;
+    padding-right: 8rem;
+}
+
+
+h1 {
+    color: white;
+    font-size: 50px;
+
+}
+h2, p, a {
+    color: rgb(226, 226, 226);
+}
+
+button {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+    background-color: bisque;
+    border-radius: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: 0;
+    width: 60%;
+    margin-top: 2rem;
+}
+
+#form-panel {
+    display: flex;
+    background-color: rgba(19, 19, 19, 0.432);
+    flex: 1 1 auto;
+    padding: 2rem;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    width: 80%;
+}
+
+label {
+    display: flex;
+    color: white;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.name-row, .phone-row, .email-row {
+    display: flex;
+    flex: 1;
+    gap: 2rem;
+}
+
+input {
+    display: flex;
+    width: 100%;
+    border-radius: 5px;
+    padding: 0.8rem;
+    border: 0;
+    background-color: rgba(56, 56, 56, 0.548);
+    color: white;
+}
+
+#first-name-container, #last-name-container, #dob-container, #phone-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+}
